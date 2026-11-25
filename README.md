@@ -80,19 +80,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [1Data Domain Security](https://apis.io/security/1data/1data-domain-security/)
+- [ONEAIX (1data / Yida Technology) Domain Security](https://apis.io/security/1data/1data-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [1Data Plans Pricing](https://apis.io/plans/1data/1data-plans-pricing/)
+- [ONEAIX (1data / Yida Technology) Plans Pricing](https://apis.io/plans/1data/1data-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [1Data Rate Limits](https://apis.io/rate-limits/1data/1data-rate-limits/)
+- [ONEAIX (1data / Yida Technology) Rate Limits](https://apis.io/rate-limits/1data/1data-rate-limits/)
 
 ## Where to find this API
 
@@ -104,16 +104,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.0** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 9.2** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 2.5** — human-only
 
@@ -138,8 +138,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 14.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.1** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/1data/](https://apis.io/providers/1data/).
 
